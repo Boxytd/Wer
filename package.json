@@ -1,0 +1,16 @@
+{
+  "name": "poxyo-jackett-server",
+  "version": "1.0.0",
+  "description": "A universal Stremio server powered by Jackett.",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "stremio-addon-sdk": "^1.6.10",
+    "node-fetch": "^2.7.0",
+    "peerflix": "github:mafintosh/peerflix",
+    "path": "^0.12.7",
+    "fs": "^0.0.1-security",
+    "os": "^0.1.2"
+  }
+}

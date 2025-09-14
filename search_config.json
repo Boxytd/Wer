@@ -1,0 +1,17 @@
+{
+  "quality_tiers": [
+    {
+      "name": "4K",
+      "keywords": ["2160p", "4k"]
+    },
+    {
+      "name": "1080p",
+      "keywords": ["1080p"]
+    },
+    {
+      "name": "720p",
+      "keywords": ["720p"]
+    }
+  ]
+}
+

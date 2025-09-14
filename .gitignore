@@ -1,0 +1,10 @@
+Node.js
+node_modules/
+npm-debug.log
+Configuration files (DO NOT SHARE)
+config.json
+Temporary files
+temp_downloads/
+*.log
+*.deb
+
